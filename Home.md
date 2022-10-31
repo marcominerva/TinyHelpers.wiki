@@ -1,4 +1,4 @@
-Welcome to the TinyHelpers wiki, a collection of helper methods and classes for .NET that I use every day. I have packed them in a single library to avoid code duplication.
+Welcome to the **TinyHelpers** wiki, a collection of helper methods and classes for .NET that I use every day. I have packed them in a single library to avoid code duplication.
 
 # Tiny .NET Helpers
 
